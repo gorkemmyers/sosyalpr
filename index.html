@@ -30,11 +30,13 @@ a{color:inherit}img,video{display:block;max-width:100%}
 .dk .b2{color:#F1EEE8;border-color:var(--lnd)}.dk .b2:hover{border-color:#F1EEE8}
 .btn i{font-style:normal;transition:transform .3s var(--e)}.btn:hover i{transform:translate(2px,-2px)}
 :focus-visible{outline:2px solid var(--o);outline-offset:3px}
-.sec{padding:128px 0}
-.hrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end;margin-bottom:56px}
+.sec{padding:80px 0}
+section:not(.dk)+style+section.sec:not(.dk),section:not(.dk)+section.sec:not(.dk){padding-top:0}
+.sth0{margin-top:96px}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end;margin-bottom:40px}
 .hrow p{max-width:42ch}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--e),transform .9s var(--e)}.rv.in{opacity:1;transform:none}
-@media(max-width:900px){.sec{padding:88px 0}.hrow{grid-template-columns:1fr;gap:24px;margin-bottom:40px}}
+@media(max-width:900px){.sec{padding:56px 0}.sth0{margin-top:64px}.hrow{grid-template-columns:1fr;gap:24px;margin-bottom:40px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 <style>
@@ -205,7 +207,7 @@ a{color:inherit}img,video{display:block;max-width:100%}
 </section>
 
 <style>
-.ser{padding:72px 0 88px;overflow:hidden}
+.ser{padding:64px 0 48px;overflow:hidden}
 .serh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}
 .serh .L{max-width:16ch}
 .rowm{display:flex;width:max-content;gap:12px;animation:mq 90s linear infinite}
@@ -226,7 +228,6 @@ a{color:inherit}img,video{display:block;max-width:100%}
  </div>
  <div class="rows" id="rows"></div>
 </section>
-
 <style>
 .pns{display:flex;gap:8px;height:560px;border-radius:var(--r2);overflow:hidden;background:url(assets/ed-coordination.webp) center/cover;padding:8px}
 .pn{flex:1;position:relative;border-radius:var(--r1);overflow:hidden;cursor:pointer;transition:flex .7s var(--e),background .5s,backdrop-filter .5s;background:rgba(247,246,243,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;flex-direction:column;justify-content:flex-end;padding:16px;outline:none}
@@ -252,7 +253,62 @@ a{color:inherit}img,video{display:block;max-width:100%}
   <div class="pns rv" id="pns" role="img" aria-label="Üç turuncu yolun ortak bir yönde birleşmesi; iletişim çalışmalarının koordinasyonu."></div>
  </div>
 </section>
-
+<style>
+.stx{border-top:1px solid var(--lnd)}
+.sti{border-bottom:1px solid var(--lnd)}
+.sth{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) auto 44px;gap:24px;align-items:center;padding:20px 0}
+.sth img{width:72px;height:54px;object-fit:cover;border-radius:var(--r1)}
+.sth .M{display:block}.sth small{color:#A9A398}
+.sth .cg{font-size:var(--s);color:#A9A398;border:1px solid var(--lnd);border-radius:var(--r1);padding:4px 10px;white-space:nowrap}
+.sth .pm{width:44px;height:44px;border-radius:var(--r1);border:1px solid var(--lnd);display:grid;place-items:center;font-size:var(--m);transition:transform .5s var(--e),background .3s}
+.sti.on .sth .pm{transform:rotate(45deg);background:var(--o);color:var(--ink);border-color:var(--o)}
+.sth:focus-visible{outline:2px solid var(--o)}
+.stb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--e)}
+.sti.on .stb{grid-template-rows:1fr}
+.stb>div{overflow:hidden}
+.stc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;padding:8px 0 40px}
+.stc .im{border-radius:var(--r2);overflow:hidden;background:#fff}
+.stc .im img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.stc .tx{display:flex;flex-direction:column;gap:24px}
+.stc .tx p.M{color:#fff}
+.sts3{display:grid;margin-top:auto;border-top:1px solid var(--lnd)}
+.sts3 div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--lnd)}
+.sts3 b{display:block;font:700 var(--l)/1 var(--hd);letter-spacing:-.04em;color:var(--o)}
+.sts3 small{color:#A9A398;text-align:right}
+.ixh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin:0 0 24px}
+.fil{display:flex;flex-wrap:wrap;gap:4px}
+.fil button{height:36px;padding:0 12px;border-radius:var(--r1);border:1px solid var(--lnd);background:transparent;color:#d8d2c8;font:500 var(--s) var(--tx);cursor:pointer;transition:.2s;display:flex;align-items:center;gap:6px}
+.fil button em{font-style:normal;color:#8d877d}
+.fil button:hover{border-color:#8d877d}.fil button.on{background:#F1EEE8;border-color:#F1EEE8;color:var(--ink)}.fil button.on em{color:var(--mut)}
+.fil+.fil{margin-top:8px}
+.ix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--lnd);border-left:1px solid var(--lnd)}
+.ixc{all:unset;box-sizing:border-box;cursor:pointer;min-height:156px;padding:16px;border-right:1px solid var(--lnd);border-bottom:1px solid var(--lnd);display:flex;flex-direction:column;justify-content:space-between;gap:16px;position:relative;transition:background .3s;animation:rin .5s var(--e) both}
+.ixc:hover,.ixc:focus-visible{background:rgba(255,255,255,.05)}
+.ixc:focus-visible{outline:2px solid var(--o);outline-offset:-2px}
+.ixc .t{display:flex;justify-content:space-between;gap:8px;font-size:var(--s);color:#A9A398}
+.ixc .t em{font-style:normal;color:var(--o)}
+.ixc .M{transition:transform .4s var(--e)}.ixc:hover .M{transform:translateX(4px)}
+.ixn{font-size:var(--s);color:#A9A398;margin:16px 0}
+.pv{position:fixed;left:0;top:0;width:300px;pointer-events:none;z-index:90;border-radius:var(--r2);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);opacity:0;transform:scale(.9);transition:opacity .25s,transform .35s var(--e);background:#fff}
+.pv.on{opacity:1;transform:scale(1)}
+.pv img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.wnote{margin-top:32px;font-size:var(--s);color:#A9A398}
+@media(max-width:960px){.sth{grid-template-columns:56px minmax(0,1fr) 44px}.sth img{width:56px;height:42px}.sth .cg{display:none}.stc{grid-template-columns:1fr}.ix{grid-template-columns:1fr 1fr}.pv{display:none}}
+@media(max-width:560px){.ix{grid-template-columns:1fr}}
+</style>
+<section class="dk sec" id="is-ornekleri">
+ <div class="wrap">
+  <div id="dizin" class="ixh" style="margin-top:0"><div><span class="ey">İçerik, web ve kreatif çalışmalar</span><h3 class="L">İşin görünür <span class="o">hali.</span></h3></div><div><div class="fil" id="f1"></div><div class="fil" id="f2"></div></div></div>
+  <p class="ixn" id="ixn" aria-live="polite"></p>
+  <div class="ix" id="ix"></div>
+  <p class="wnote">Mareo ile yürütülen projelerde işbirliği bilgisi ilgili kartlarda belirtilmiştir. Web tasarım görselleri: Mareo portfolyosu.</p>
+  <div class="sth0" id="hikayeler">
+  <span class="ey rv">Sosyal medya / Raporlanan büyüme</span>
+  <div class="hrow"><h2 class="L rv">Her markanın <span class="o">kendi hikâyesi.</span></h2><p class="mu rv">İşi tanıyan, markanın dilini koruyan içerik, tasarım ve web çalışmalarımız.</p></div>
+  <div class="stx rv" id="stx"></div>
+  </div>
+ </div>
+</section>
 <style>
 .ya{background:var(--bg2);border-radius:var(--r2);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);overflow:hidden;min-height:560px}
 .yl{padding:40px;display:flex;flex-direction:column}
@@ -293,7 +349,6 @@ a{color:inherit}img,video{display:block;max-width:100%}
   </div>
  </div>
 </section>
-
 <style>
 .sk{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
 .skl{border-top:1px solid var(--ln)}
@@ -317,7 +372,7 @@ a{color:inherit}img,video{display:block;max-width:100%}
 .skw .y{margin-top:auto;font-size:var(--s);color:var(--od);padding:8px}
 @media(max-width:960px){.sk{grid-template-columns:1fr}.skr{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="sektorler" style="padding-top:0">
+<section class="sec" id="sektorler">
  <div class="wrap">
   <span class="ey rv">Kimlerle çalışırız?</span>
   <div class="hrow"><h2 class="L rv">Her işin <span class="o">kendi dili var.</span></h2><p class="mu rv">İletişimi işinizin gerçekleriyle birlikte düşünür, birikiminize ve hedeflerinize uygun kurgularız.</p></div>
@@ -327,87 +382,39 @@ a{color:inherit}img,video{display:block;max-width:100%}
   </div>
  </div>
 </section>
-
 <style>
-.svx{position:relative;background:var(--pap);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);overflow:hidden}
-.svx .wrap{position:relative}
-.svh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:64px;align-items:end;padding-top:112px}
-.rb{position:relative;height:620px;margin:24px 0 0}
-.rb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.st{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
-.st i{display:block;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid #d8d2c8;transition:border-color .4s,transform .5s var(--e);transform:scale(.6)}
-.st.on i{border-color:var(--o);transform:scale(1)}
-.st .lb{position:absolute;left:50%;white-space:nowrap;transform:translate(-50%,0);background:var(--pap);border:1px solid var(--ln);border-radius:var(--r1);padding:8px 12px;opacity:.25;transition:opacity .5s,transform .5s var(--e),border-color .4s;box-shadow:0 12px 24px -16px rgba(40,30,20,.4)}
-.st .lb small{display:block;color:var(--mut)}
-.st.up .lb{bottom:30px}.st.dn .lb{top:30px}.st.rt .lb{left:26px;top:50%;transform:translateY(-50%);white-space:normal;width:min(60vw,240px)}.st.lf .lb{left:auto;right:26px;top:50%;transform:translateY(-50%);white-space:normal;width:min(60vw,240px);text-align:right}
-.st.on .lb{opacity:1;border-color:#f2c79c}
-.rb svg.plane{position:absolute;inset:auto;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;pointer-events:none;will-change:transform}
-.svf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:center;padding:24px 0 112px}
-.svf .pic{border-radius:var(--r2);overflow:hidden;position:relative}
-.svf .pic img{aspect-ratio:21/9;object-fit:cover;width:100%}
-.svf .pic figcaption{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);border-radius:var(--r1);padding:8px 12px}
-.svf .pic figcaption small{display:block;color:var(--mut)}
-@media(max-width:900px){.svh{grid-template-columns:1fr;gap:24px;padding-top:88px}.svf{grid-template-columns:1fr;padding-bottom:88px}.rb{height:1080px}}
+.bl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
+.bc{text-decoration:none;display:flex;flex-direction:column;gap:12px}
+.bc .im{border-radius:var(--r2);overflow:hidden;background:var(--bg2);display:grid;place-items:center;position:relative;aspect-ratio:16/10}
+.bc .im img{width:58%;transition:transform .8s var(--e)}
+.bc:hover .im img{transform:translateY(-6px) rotate(-1deg)}
+.bc .ov{position:absolute;left:16px;bottom:16px;right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.bc .ov span{background:var(--pap);border-radius:var(--r1);padding:4px 8px;font-size:var(--s)}
+.bc .ov span:last-child{font-weight:500}
+.bc .mt{display:flex;gap:8px;color:var(--mut);font-size:var(--s)}
+.bc p{color:var(--mut);font-size:var(--s)}
+.bc .rd{font-size:var(--s);font-weight:500;color:var(--od)}
+.blr{display:grid;gap:16px;align-content:start}
+.blr .bc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;align-items:start;padding-bottom:16px;border-bottom:1px solid var(--ln)}
+.blr .bc .im{aspect-ratio:4/3}.blr .bc .im img{width:66%}.blr .bc .ov{left:8px;bottom:8px;right:8px}.blr .bc .ov span:first-child{display:none}
+.blr .bc>div:last-child{display:flex;flex-direction:column;gap:8px}
+.blf{display:flex;justify-content:flex-end;margin-top:32px}
+@media(max-width:900px){.bl{grid-template-columns:1fr}.blr .bc{grid-template-columns:1fr}}
 </style>
-<section class="svx" id="hizmetler">
+<section class="sec" id="blog">
  <div class="wrap">
-  <div class="svh"><div><span class="ey rv">Hizmetlerimiz</span><h2 class="L rv">Birbiriyle konuşan <span class="o">iletişim çözümleri.</span></h2></div><p class="mu rv">Tek bir çalışma ya da devamlı işbirliği. Kapsamı, ihtiyacınıza göre birlikte belirleriz.</p></div>
-  <div class="rb" id="rb">
-   <svg id="rbs" aria-hidden="true"><defs><filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="8"/></filter></defs>
-    <path id="rp0" fill="none" stroke="rgba(60,40,20,.18)" stroke-width="30" stroke-linecap="round" filter="url(#sh)" transform="translate(0 18)"/>
-    <path id="rp1" fill="none" stroke="#EE8A2B" stroke-width="30" stroke-linecap="round"/>
-    <path id="rp2" fill="none" stroke="#F7AE68" stroke-width="9" stroke-linecap="round" transform="translate(0 -7)" opacity=".8"/>
-    <path id="rp3" fill="none" stroke="#C9650F" stroke-width="4" stroke-linecap="round" transform="translate(0 11)" opacity=".35"/>
-   </svg>
-   <div id="sts"></div>
-   <svg class="plane" id="plane" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 22 L40 6 L22 40 L19 26 Z" fill="#fff" stroke="#1E1D1B" stroke-width="2" stroke-linejoin="round"/><path d="M19 26 L40 6" stroke="#1E1D1B" stroke-width="2"/></svg>
-  </div>
-  <div class="svf">
-   <figure class="pic rv"><img src="assets/ed-ideas.webp" alt="Kanat biçiminde gölge oluşturan turuncu kâğıt uçak; bir fikrin taşıdığı potansiyel." loading="lazy"><figcaption><small>Fikirden mesaja</small><span class="M">İyi bir fikir, doğru anlatımla yol alır.</span></figcaption></figure>
-   <div class="rv"><a class="btn b1" href="#iletisim">İletişiminiz üzerine konuşalım <i>↗︎</i></a></div>
-  </div>
- </div>
-</section>
-
-
-<style>
-.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
-.ph{position:relative;border-radius:var(--r2);overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
-.ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:62% 50%;will-change:transform}
-.ph blockquote{position:absolute;left:0;right:0;bottom:0;margin:0;padding:40px 24px 24px;background:linear-gradient(transparent,rgba(20,19,17,.72));color:#fff}
-.ph blockquote small{display:block;margin-top:4px;color:#e2ddd4}
-.abt p{margin-top:16px}.abt .lead{margin-top:32px}.abt .btn{margin-top:32px}
-.tl{margin-top:96px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
-.tl::before,.tl .ln{content:"";position:absolute;left:0;top:calc(var(--l)*1.02 + 24px);height:1px;background:var(--ln);right:0}
-.tl .ln{background:var(--o);right:auto;width:0;transition:width 2.2s var(--e)}
-.tl.in .ln{width:100%}
-.tl>div:not(.ln){padding-right:32px}
-.tl b{display:block;font:700 var(--l)/1.02 var(--hd);letter-spacing:-.04em}
-.tl i{display:block;width:11px;height:11px;border-radius:3px;background:var(--bg);border:1.5px solid var(--o);margin:18px 0 20px;position:relative;z-index:1}
-.tl>div:last-child b{color:var(--od)}
-@media(max-width:900px){.ab{grid-template-columns:1fr;gap:40px}.tl{grid-template-columns:1fr;gap:32px;margin-top:64px}.tl::before,.tl .ln{display:none}}
-</style>
-<section class="sec" id="biz" style="padding-top:0">
- <div class="wrap">
-  <div class="ab">
-   <div class="ph rv" id="ph"><img src="assets/aysegul.webp" alt="Ayşegül Metin, kitaplığın yanında." loading="lazy"><blockquote><p class="M">Deneyimle düşünür. Sorumlulukla ilerleriz.</p><small>Ayşegül Metin</small></blockquote></div>
-   <div class="abt">
-    <span class="ey rv">Biz kimiz?</span>
-    <h2 class="L rv">Masaya deneyim, işinize <span class="o">özen.</span></h2>
-    <p class="lead M rv">Kurumsal iletişimin içinden gelen bir bakış. Doğrudan, ulaşılabilir bir çalışma ilişkisi.</p>
-    <p class="mu rv">Sosyal PR’ın kurucusu Ayşegül Metin, 2003’ten bu yana farklı sektörlerde iletişim ve halkla ilişkiler alanlarında çalıştı. Kurumsal iletişim departmanlarında kazandığı yöneticilik deneyimini, 2019’da kurduğu Sosyal PR’a taşıdı.</p>
-    <p class="mu rv">Bugün bu deneyim; hedeflerinizi, bütçenizi ve kurum içi süreçlerinizi anlayan bir danışmanlığa dönüşüyor. Doğrudan üretim ve proje bazlı uzman iş ortaklarıyla, çalışmalarınızın koordinasyonunu ve teslim takibini üstleniyoruz.</p>
-    <a class="btn b1 rv" href="#iletisim">Tanışalım <i>↗︎</i></a>
+  <span class="ey rv">Blog</span>
+  <div class="hrow"><h2 class="L rv">İletişime dair <span class="o">birkaç düşünce.</span></h2><p class="mu rv">Bakış açımızdan notlar</p></div>
+  <div class="bl">
+   <a class="bc rv" href="#b-web-sitesi-yenileme-kontrol-listesi"><div class="im"><img src="assets/blog-web.webp" alt="Bir tarayıcı penceresinde turuncu onay işaretleriyle gösterilen web sitesi yayın kontrol listesi." loading="lazy"><div class="ov"><span>Web sitesi yenileme</span><span>Yayına 7 adımda hazırlanın.</span></div></div><div class="mt"><span>Web sitesi</span><span>·</span><time datetime="2026-12-08">8 Aralık 2026</time></div><h3 class="M">Web sitesi yenileme kontrol listesi: Yayına geçmeden önce 7 adım</h3><p>İçerikten yönlendirmelere, mobil formlardan yayın günü kontrollerine kadar 7 adımlık rehber.</p><span class="rd">Yazıyı oku ↗︎</span></a>
+   <div class="blr">
+    <a class="bc rv" href="#b-sosyal-medya-icerik-takvimi"><div class="im" style="background:#2a2826"><img src="assets/blog-takvim.webp" alt="Turuncu ve antrasit renklerde, yayın günleri işaretlenmiş aylık takvim ikonu." loading="lazy"><div class="ov"><span>Sosyal medya</span><span>İçerik takviminizi hazırlayın.</span></div></div><div><div class="mt"><span>Sosyal medya</span><span>·</span><time datetime="2026-12-08">8 Aralık 2026</time></div><h3 class="M">Sosyal medya içerik takvimi nasıl hazırlanır? KOBİ’ler için aylık örnek</h3><p>Dört haftalık örnekle içerikleri, yayın günlerini ve ekip görevlerini planlayın.</p><span class="rd">Yazıyı oku ↗︎</span></div></a>
+    <a class="bc rv" href="#b-kurumsal-kimlik-kilavuzu-nasil-hazirlanir"><div class="im" style="background:#F3E4D2"><img src="assets/blog-kimlik.webp" alt="Turuncu marka işareti ve renk örnekleri içeren açık kurumsal kimlik kılavuzu." loading="lazy"><div class="ov"><span>Kurumsal kimlik</span><span>Kılavuzu hazırlayın.</span></div></div><div><div class="mt"><span>Kurumsal kimlik</span><span>·</span><time datetime="2026-12-02">2 Aralık 2026</time></div><h3 class="M">Kurumsal kimlik kılavuzu nasıl hazırlanır? KOBİ’ler için teslim ve kullanım kontrol listesi</h3><p>Logo, renk, tipografi ve şablonların teslimini ve günlük kullanımını kontrol listesiyle planlayın.</p><span class="rd">Yazıyı oku ↗︎</span></div></a>
    </div>
   </div>
-  <div class="tl" id="tl"><div class="ln"></div>
-   <div><b>2003</b><i></i><small class="mu">İletişim deneyiminin başlangıcı</small></div>
-   <div><b>2019</b><i></i><small class="mu">Sosyal PR’ın kuruluşu</small></div>
-   <div><b>Bugün</b><i></i><small class="mu">Hedeflerinizi, bütçenizi ve kurum içi süreçlerinizi anlayan bir danışmanlık</small></div>
-  </div>
+  <div class="blf"><a class="btn b2" href="#p-blog">Tüm blog yazıları <i>↗︎</i></a></div>
  </div>
 </section>
-
 <style>
 .map{position:relative;height:min(78vh,700px);min-height:520px;border-radius:var(--r2);overflow:hidden;background:#9ED0DE;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:inset 0 0 0 1px rgba(30,29,27,.08)}
 .map.drag{cursor:grabbing}
@@ -427,14 +434,14 @@ a{color:inherit}img,video{display:block;max-width:100%}
 @keyframes psh{45%,55%{transform:translate(-50%,-50%) scale(.7);opacity:.6}}
 .cl{position:absolute;pointer-events:none;will-change:transform;animation:dr linear infinite}
 @keyframes dr{from{translate:-30vw 0}to{translate:110vw 0}}
-.mcard{position:absolute;left:24px;top:24px;width:min(380px,calc(100% - 48px));background:var(--pap);border-radius:var(--r2);padding:24px;box-shadow:0 30px 60px -30px rgba(20,40,50,.5);cursor:default}
+.mcard{position:absolute;left:24px;top:24px;width:min(460px,calc(100% - 48px));background:var(--pap);border-radius:var(--r2);padding:24px;box-shadow:0 30px 60px -30px rgba(20,40,50,.5);cursor:default}
 .mcard address{font-style:normal;margin:16px 0 24px}
 .mctl{position:absolute;right:16px;bottom:16px;display:flex;gap:6px}
 .mctl button{width:44px;height:44px;border-radius:var(--r1);border:0;background:var(--pap);font:600 var(--m) var(--hd);cursor:pointer;box-shadow:0 8px 16px -10px rgba(0,0,0,.4)}
 .mhint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:rgba(255,255,255,.9);border-radius:var(--r1);padding:6px 10px;font-size:var(--s);pointer-events:none}
 @media(max-width:760px){.mcard{position:relative;left:0;top:0;width:auto;margin:0 0 16px}.mapw{display:flex;flex-direction:column}.mhint{display:none}}
 </style>
-<section style="padding:0 0 128px">
+<section style="padding:0 0 80px">
  <div class="wrap mapw" id="konum">
   <div class="map rv" id="map" aria-label="Çizgi film tarzında Maltepe ve çevresi haritası; Sosyal PR'ın ofisi işaretli. Sürükleyerek gezilebilir.">
    <svg id="msv" viewBox="0 0 1118 960" preserveAspectRatio="xMidYMid slice">
@@ -471,119 +478,83 @@ a{color:inherit}img,video{display:block;max-width:100%}
   </div>
  </div>
 </section>
-
 <style>
-.stx{border-top:1px solid var(--lnd)}
-.sti{border-bottom:1px solid var(--lnd)}
-.sth{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) auto 44px;gap:24px;align-items:center;padding:20px 0}
-.sth img{width:72px;height:54px;object-fit:cover;border-radius:var(--r1)}
-.sth .M{display:block}.sth small{color:#A9A398}
-.sth .cg{font-size:var(--s);color:#A9A398;border:1px solid var(--lnd);border-radius:var(--r1);padding:4px 10px;white-space:nowrap}
-.sth .pm{width:44px;height:44px;border-radius:var(--r1);border:1px solid var(--lnd);display:grid;place-items:center;font-size:var(--m);transition:transform .5s var(--e),background .3s}
-.sti.on .sth .pm{transform:rotate(45deg);background:var(--o);color:var(--ink);border-color:var(--o)}
-.sth:focus-visible{outline:2px solid var(--o)}
-.stb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--e)}
-.sti.on .stb{grid-template-rows:1fr}
-.stb>div{overflow:hidden}
-.stc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;padding:8px 0 40px}
-.stc .im{border-radius:var(--r2);overflow:hidden;background:#fff}
-.stc .im img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.stc .tx{display:flex;flex-direction:column;gap:24px}
-.stc .tx p.M{color:#fff}
-.sts3{display:grid;margin-top:auto;border-top:1px solid var(--lnd)}
-.sts3 div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--lnd)}
-.sts3 b{display:block;font:700 var(--l)/1 var(--hd);letter-spacing:-.04em;color:var(--o)}
-.sts3 small{color:#A9A398;text-align:right}
-.ixh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin:128px 0 24px}
-.fil{display:flex;flex-wrap:wrap;gap:4px}
-.fil button{height:36px;padding:0 12px;border-radius:var(--r1);border:1px solid var(--lnd);background:transparent;color:#d8d2c8;font:500 var(--s) var(--tx);cursor:pointer;transition:.2s;display:flex;align-items:center;gap:6px}
-.fil button em{font-style:normal;color:#8d877d}
-.fil button:hover{border-color:#8d877d}.fil button.on{background:#F1EEE8;border-color:#F1EEE8;color:var(--ink)}.fil button.on em{color:var(--mut)}
-.fil+.fil{margin-top:8px}
-.ix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--lnd);border-left:1px solid var(--lnd)}
-.ixc{all:unset;box-sizing:border-box;cursor:pointer;min-height:156px;padding:16px;border-right:1px solid var(--lnd);border-bottom:1px solid var(--lnd);display:flex;flex-direction:column;justify-content:space-between;gap:16px;position:relative;transition:background .3s;animation:rin .5s var(--e) both}
-.ixc:hover,.ixc:focus-visible{background:rgba(255,255,255,.05)}
-.ixc:focus-visible{outline:2px solid var(--o);outline-offset:-2px}
-.ixc .t{display:flex;justify-content:space-between;gap:8px;font-size:var(--s);color:#A9A398}
-.ixc .t em{font-style:normal;color:var(--o)}
-.ixc .M{transition:transform .4s var(--e)}.ixc:hover .M{transform:translateX(4px)}
-.ixn{font-size:var(--s);color:#A9A398;margin:16px 0}
-.pv{position:fixed;left:0;top:0;width:300px;pointer-events:none;z-index:90;border-radius:var(--r2);overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);opacity:0;transform:scale(.9);transition:opacity .25s,transform .35s var(--e);background:#fff}
-.pv.on{opacity:1;transform:scale(1)}
-.pv img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.wnote{margin-top:32px;font-size:var(--s);color:#A9A398}
-@media(max-width:960px){.sth{grid-template-columns:56px minmax(0,1fr) 44px}.sth img{width:56px;height:42px}.sth .cg{display:none}.stc{grid-template-columns:1fr}.ix{grid-template-columns:1fr 1fr}.pv{display:none}}
-@media(max-width:560px){.ix{grid-template-columns:1fr}}
+.svx{position:relative;background:var(--pap);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);overflow:hidden}
+.svx .wrap{position:relative}
+.svh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:64px;align-items:end;padding-top:80px}
+.rb{position:relative;height:620px;margin:24px 0 0}
+.rb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.st{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
+.st i{display:block;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid #d8d2c8;transition:border-color .4s,transform .5s var(--e);transform:scale(.6)}
+.st.on i{border-color:var(--o);transform:scale(1)}
+.st .lb{position:absolute;left:50%;white-space:nowrap;transform:translate(-50%,0);background:var(--pap);border:1px solid var(--ln);border-radius:var(--r1);padding:8px 12px;opacity:.25;transition:opacity .5s,transform .5s var(--e),border-color .4s;box-shadow:0 12px 24px -16px rgba(40,30,20,.4)}
+.st .lb small{display:block;color:var(--mut)}
+.st.up .lb{bottom:30px}.st.dn .lb{top:30px}.st.rt .lb{left:26px;top:50%;transform:translateY(-50%);white-space:normal;width:min(60vw,240px)}.st.lf .lb{left:auto;right:26px;top:50%;transform:translateY(-50%);white-space:normal;width:min(60vw,240px);text-align:right}
+.st.on .lb{opacity:1;border-color:#f2c79c}
+.rb svg.plane{position:absolute;inset:auto;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;pointer-events:none;will-change:transform}
+.svf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:40px;align-items:center;padding:24px 0 80px}
+.svf .pic{border-radius:var(--r2);overflow:hidden;position:relative}
+.svf .pic img{aspect-ratio:21/9;object-fit:cover;width:100%}
+.svf .pic figcaption{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);border-radius:var(--r1);padding:8px 12px}
+.svf .pic figcaption small{display:block;color:var(--mut)}
+@media(max-width:900px){.svh{grid-template-columns:1fr;gap:24px;padding-top:88px}.svf{grid-template-columns:1fr;padding-bottom:88px}.rb{height:1080px}}
 </style>
-<section class="dk sec" id="hikayeler">
+<section class="svx" id="hizmetler">
  <div class="wrap">
-  <span class="ey rv">Sosyal medya / Raporlanan büyüme</span>
-  <div class="hrow"><h2 class="L rv">Her markanın <span class="o">kendi hikâyesi.</span></h2><p class="mu rv">İşi tanıyan, markanın dilini koruyan içerik, tasarım ve web çalışmalarımız.</p></div>
-  <div class="stx rv" id="stx"></div>
-  <div id="dizin" class="ixh"><div><span class="ey">İçerik, web ve kreatif çalışmalar</span><h3 class="L">İşin görünür <span class="o">hali.</span></h3></div><div><div class="fil" id="f1"></div><div class="fil" id="f2"></div></div></div>
-  <p class="ixn" id="ixn" aria-live="polite"></p>
-  <div class="ix" id="ix"></div>
-  <p class="wnote">Mareo ile yürütülen projelerde işbirliği bilgisi ilgili kartlarda belirtilmiştir. Web tasarım görselleri: Mareo portfolyosu.</p>
+  <div class="svh"><div><span class="ey rv">Hizmetlerimiz</span><h2 class="L rv">Birbiriyle konuşan <span class="o">iletişim çözümleri.</span></h2></div><p class="mu rv">Tek bir çalışma ya da devamlı işbirliği. Kapsamı, ihtiyacınıza göre birlikte belirleriz.</p></div>
+  <div class="rb" id="rb">
+   <svg id="rbs" aria-hidden="true"><defs><filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <path id="rp0" fill="none" stroke="rgba(60,40,20,.18)" stroke-width="30" stroke-linecap="round" filter="url(#sh)" transform="translate(0 18)"/>
+    <path id="rp1" fill="none" stroke="#EE8A2B" stroke-width="30" stroke-linecap="round"/>
+    <path id="rp2" fill="none" stroke="#F7AE68" stroke-width="9" stroke-linecap="round" transform="translate(0 -7)" opacity=".8"/>
+    <path id="rp3" fill="none" stroke="#C9650F" stroke-width="4" stroke-linecap="round" transform="translate(0 11)" opacity=".35"/>
+   </svg>
+   <div id="sts"></div>
+   <svg class="plane" id="plane" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 22 L40 6 L22 40 L19 26 Z" fill="#fff" stroke="#1E1D1B" stroke-width="2" stroke-linejoin="round"/><path d="M19 26 L40 6" stroke="#1E1D1B" stroke-width="2"/></svg>
+  </div>
+  <div class="svf">
+   <figure class="pic rv"><img src="assets/ed-ideas.webp" alt="Kanat biçiminde gölge oluşturan turuncu kâğıt uçak; bir fikrin taşıdığı potansiyel." loading="lazy"><figcaption><small>Fikirden mesaja</small><span class="M">İyi bir fikir, doğru anlatımla yol alır.</span></figcaption></figure>
+   <div class="rv"><a class="btn b1" href="#iletisim">İletişiminiz üzerine konuşalım <i>↗︎</i></a></div>
+  </div>
  </div>
 </section>
-<div class="pv" id="pv" aria-hidden="true"><img alt=""></div>
-
 <style>
-dialog{border:0;padding:0;border-radius:var(--r2);width:min(1040px,calc(100% - 32px));max-height:calc(100svh - 32px);background:var(--pap);color:var(--ink);box-shadow:0 40px 80px -20px rgba(0,0,0,.5)}
-dialog::backdrop{background:rgba(20,19,17,.6);backdrop-filter:blur(4px)}
-dialog[open]{animation:dg .45s var(--e)}
-@keyframes dg{from{opacity:0;transform:translateY(16px) scale(.98)}}
-.dgw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
-.dgi{position:relative;background:#fff}
-.dgi img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.dgi .sw{position:absolute;left:16px;top:16px;display:flex;gap:4px}
-.dgi .sw button{height:32px;padding:0 10px;border-radius:var(--r1);border:0;background:rgba(30,29,27,.75);color:#fff;font:500 var(--s) var(--tx);cursor:pointer}
-.dgi .sw button.on{background:var(--o);color:var(--ink)}
-.dgt{padding:32px;display:flex;flex-direction:column;gap:12px;overflow:auto}
-.dgt small{color:var(--mut)}
-.dgt .st{display:flex;flex-wrap:wrap;gap:16px;font-size:var(--s);color:var(--mut)}.dgt .st b{color:var(--od);font:700 var(--m) var(--hd)}
-.dgf{margin-top:auto;padding-top:16px;border-top:1px solid var(--ln);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:var(--s);color:var(--mut)}
-.dgn{display:flex;gap:8px}
-.dgn button,.dgx{width:44px;height:44px;border-radius:var(--r1);border:1px solid var(--ln);background:var(--pap);font:500 var(--m) var(--tx);cursor:pointer}
-.dgx{position:absolute;right:12px;top:12px;z-index:2}
-@media(max-width:800px){.dgw{grid-template-columns:1fr}.dgt{padding:24px}}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.ph{position:relative;border-radius:var(--r2);overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
+.ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:62% 50%;will-change:transform}
+.ph blockquote{position:absolute;left:0;right:0;bottom:0;margin:0;padding:40px 24px 24px;background:linear-gradient(transparent,rgba(20,19,17,.72));color:#fff}
+.ph blockquote small{display:block;margin-top:4px;color:#e2ddd4}
+.abt p{margin-top:16px}.abt .lead{margin-top:32px}.abt .btn{margin-top:32px}
+.tl{margin-top:64px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
+.tl::before,.tl .ln{content:"";position:absolute;left:0;top:calc(var(--l)*1.02 + 24px);height:1px;background:var(--ln);right:0}
+.tl .ln{background:var(--o);right:auto;width:0;transition:width 2.2s var(--e)}
+.tl.in .ln{width:100%}
+.tl>div:not(.ln){padding-right:32px}
+.tl b{display:block;font:700 var(--l)/1.02 var(--hd);letter-spacing:-.04em}
+.tl i{display:block;width:11px;height:11px;border-radius:3px;background:var(--bg);border:1.5px solid var(--o);margin:18px 0 20px;position:relative;z-index:1}
+.tl>div:last-child b{color:var(--od)}
+@media(max-width:900px){.ab{grid-template-columns:1fr;gap:40px}.tl{grid-template-columns:1fr;gap:32px;margin-top:64px}.tl::before,.tl .ln{display:none}}
 </style>
-<dialog id="dg" aria-label="Çalışma detayı"><button class="dgx" id="dgx" aria-label="Kapat">×</button><div class="dgw"><div class="dgi"><img id="dgimg" alt=""><div class="sw" id="dgsw"></div></div><div class="dgt" id="dgt"></div></div></dialog>
-
-<style>
-.bl{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
-.bc{text-decoration:none;display:flex;flex-direction:column;gap:12px}
-.bc .im{border-radius:var(--r2);overflow:hidden;background:var(--bg2);display:grid;place-items:center;position:relative;aspect-ratio:16/10}
-.bc .im img{width:58%;transition:transform .8s var(--e)}
-.bc:hover .im img{transform:translateY(-6px) rotate(-1deg)}
-.bc .ov{position:absolute;left:16px;bottom:16px;right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.bc .ov span{background:var(--pap);border-radius:var(--r1);padding:4px 8px;font-size:var(--s)}
-.bc .ov span:last-child{font-weight:500}
-.bc .mt{display:flex;gap:8px;color:var(--mut);font-size:var(--s)}
-.bc p{color:var(--mut);font-size:var(--s)}
-.bc .rd{font-size:var(--s);font-weight:500;color:var(--od)}
-.blr{display:grid;gap:16px;align-content:start}
-.blr .bc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px;align-items:start;padding-bottom:16px;border-bottom:1px solid var(--ln)}
-.blr .bc .im{aspect-ratio:4/3}.blr .bc .im img{width:66%}.blr .bc .ov{left:8px;bottom:8px;right:8px}.blr .bc .ov span:first-child{display:none}
-.blr .bc>div:last-child{display:flex;flex-direction:column;gap:8px}
-.blf{display:flex;justify-content:flex-end;margin-top:32px}
-@media(max-width:900px){.bl{grid-template-columns:1fr}.blr .bc{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="blog">
+<section class="sec" id="biz">
  <div class="wrap">
-  <span class="ey rv">Blog</span>
-  <div class="hrow"><h2 class="L rv">İletişime dair <span class="o">birkaç düşünce.</span></h2><p class="mu rv">Bakış açımızdan notlar</p></div>
-  <div class="bl">
-   <a class="bc rv" href="#b-web-sitesi-yenileme-kontrol-listesi"><div class="im"><img src="assets/blog-web.webp" alt="Bir tarayıcı penceresinde turuncu onay işaretleriyle gösterilen web sitesi yayın kontrol listesi." loading="lazy"><div class="ov"><span>Web sitesi yenileme</span><span>Yayına 7 adımda hazırlanın.</span></div></div><div class="mt"><span>Web sitesi</span><span>·</span><time datetime="2026-12-08">8 Aralık 2026</time></div><h3 class="M">Web sitesi yenileme kontrol listesi: Yayına geçmeden önce 7 adım</h3><p>İçerikten yönlendirmelere, mobil formlardan yayın günü kontrollerine kadar 7 adımlık rehber.</p><span class="rd">Yazıyı oku ↗︎</span></a>
-   <div class="blr">
-    <a class="bc rv" href="#b-sosyal-medya-icerik-takvimi"><div class="im" style="background:#2a2826"><img src="assets/blog-takvim.webp" alt="Turuncu ve antrasit renklerde, yayın günleri işaretlenmiş aylık takvim ikonu." loading="lazy"><div class="ov"><span>Sosyal medya</span><span>İçerik takviminizi hazırlayın.</span></div></div><div><div class="mt"><span>Sosyal medya</span><span>·</span><time datetime="2026-12-08">8 Aralık 2026</time></div><h3 class="M">Sosyal medya içerik takvimi nasıl hazırlanır? KOBİ’ler için aylık örnek</h3><p>Dört haftalık örnekle içerikleri, yayın günlerini ve ekip görevlerini planlayın.</p><span class="rd">Yazıyı oku ↗︎</span></div></a>
-    <a class="bc rv" href="#b-kurumsal-kimlik-kilavuzu-nasil-hazirlanir"><div class="im" style="background:#F3E4D2"><img src="assets/blog-kimlik.webp" alt="Turuncu marka işareti ve renk örnekleri içeren açık kurumsal kimlik kılavuzu." loading="lazy"><div class="ov"><span>Kurumsal kimlik</span><span>Kılavuzu hazırlayın.</span></div></div><div><div class="mt"><span>Kurumsal kimlik</span><span>·</span><time datetime="2026-12-02">2 Aralık 2026</time></div><h3 class="M">Kurumsal kimlik kılavuzu nasıl hazırlanır? KOBİ’ler için teslim ve kullanım kontrol listesi</h3><p>Logo, renk, tipografi ve şablonların teslimini ve günlük kullanımını kontrol listesiyle planlayın.</p><span class="rd">Yazıyı oku ↗︎</span></div></a>
+  <div class="ab">
+   <div class="ph rv" id="ph"><img src="assets/aysegul.webp" alt="Ayşegül Metin, kitaplığın yanında." loading="lazy"><blockquote><p class="M">Deneyimle düşünür. Sorumlulukla ilerleriz.</p><small>Ayşegül Metin</small></blockquote></div>
+   <div class="abt">
+    <span class="ey rv">Biz kimiz?</span>
+    <h2 class="L rv">Masaya deneyim, işinize <span class="o">özen.</span></h2>
+    <p class="lead M rv">Kurumsal iletişimin içinden gelen bir bakış. Doğrudan, ulaşılabilir bir çalışma ilişkisi.</p>
+    <p class="mu rv">Sosyal PR’ın kurucusu Ayşegül Metin, 2003’ten bu yana farklı sektörlerde iletişim ve halkla ilişkiler alanlarında çalıştı. Kurumsal iletişim departmanlarında kazandığı yöneticilik deneyimini, 2019’da kurduğu Sosyal PR’a taşıdı.</p>
+    <p class="mu rv">Bugün bu deneyim; hedeflerinizi, bütçenizi ve kurum içi süreçlerinizi anlayan bir danışmanlığa dönüşüyor. Doğrudan üretim ve proje bazlı uzman iş ortaklarıyla, çalışmalarınızın koordinasyonunu ve teslim takibini üstleniyoruz.</p>
+    <a class="btn b1 rv" href="#iletisim">Tanışalım <i>↗︎</i></a>
    </div>
   </div>
-  <div class="blf"><a class="btn b2" href="#p-blog">Tüm blog yazıları <i>↗︎</i></a></div>
+  <div class="tl" id="tl"><div class="ln"></div>
+   <div><b>2003</b><i></i><small class="mu">İletişim deneyiminin başlangıcı</small></div>
+   <div><b>2019</b><i></i><small class="mu">Sosyal PR’ın kuruluşu</small></div>
+   <div><b>Bugün</b><i></i><small class="mu">Hedeflerinizi, bütçenizi ve kurum içi süreçlerinizi anlayan bir danışmanlık</small></div>
+  </div>
  </div>
 </section>
-
 <style>
 .cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
 .cta p.mu{margin:24px 0 32px;max-width:40ch}
@@ -598,7 +569,6 @@ dialog[open]{animation:dg .45s var(--e)}
   <figure class="pic rv"><img src="assets/ed-partnership.webp" alt="Turuncu ve gri dairelerin buluştuğu noktada birlikte çalışan iki kişi; iletişim partnerliği." loading="lazy"><figcaption><b>Birlikte düşünür, birlikte ilerleriz.</b><br>Strateji. Üretim. Yönetim.</figcaption></figure>
  </div>
 </section>
-
 <style>
 .ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px}
 .dl{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:80px;border-top:1px solid var(--ln);text-decoration:none}
@@ -648,6 +618,40 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--o);outline-offse
   </div>
  </div>
 </section>
+
+
+
+
+
+
+
+
+<div class="pv" id="pv" aria-hidden="true"><img alt=""></div>
+
+<style>
+dialog{border:0;padding:0;border-radius:var(--r2);width:min(1040px,calc(100% - 32px));max-height:calc(100svh - 32px);background:var(--pap);color:var(--ink);box-shadow:0 40px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(20,19,17,.6);backdrop-filter:blur(4px)}
+dialog[open]{animation:dg .45s var(--e)}
+@keyframes dg{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.dgw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.dgi{position:relative;background:#fff}
+.dgi img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dgi .sw{position:absolute;left:16px;top:16px;display:flex;gap:4px}
+.dgi .sw button{height:32px;padding:0 10px;border-radius:var(--r1);border:0;background:rgba(30,29,27,.75);color:#fff;font:500 var(--s) var(--tx);cursor:pointer}
+.dgi .sw button.on{background:var(--o);color:var(--ink)}
+.dgt{padding:32px;display:flex;flex-direction:column;gap:12px;overflow:auto}
+.dgt small{color:var(--mut)}
+.dgt .st{display:flex;flex-wrap:wrap;gap:16px;font-size:var(--s);color:var(--mut)}.dgt .st b{color:var(--od);font:700 var(--m) var(--hd)}
+.dgf{margin-top:auto;padding-top:16px;border-top:1px solid var(--ln);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:var(--s);color:var(--mut)}
+.dgn{display:flex;gap:8px}
+.dgn button,.dgx{width:44px;height:44px;border-radius:var(--r1);border:1px solid var(--ln);background:var(--pap);font:500 var(--m) var(--tx);cursor:pointer}
+.dgx{position:absolute;right:12px;top:12px;z-index:2}
+@media(max-width:800px){.dgw{grid-template-columns:1fr}.dgt{padding:24px}}
+</style>
+<dialog id="dg" aria-label="Çalışma detayı"><button class="dgx" id="dgx" aria-label="Kapat">×</button><div class="dgw"><div class="dgi"><img id="dgimg" alt=""><div class="sw" id="dgsw"></div></div><div class="dgt" id="dgt"></div></div></dialog>
+
+
+
 
 <style>
 .ft{background:var(--bg2);border-top:1px solid var(--ln);padding:80px 0 32px}
